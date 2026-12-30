@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-08T14:46:54.428688",
+  "scraped_at": "2026-12-30T18:26:55.245537",
   "complementos": [
     {
       "name": "Factura de retenciones e información de pagos (Anexo 20)",
@@ -222,13 +222,13 @@
               ]
             },
             "xls": {
-              "source_url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI_V_4_20261106.xls",
-              "last_modified": "2026-11-06",
+              "source_url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI_V_4_20261218.xls",
+              "last_modified": "2026-12-18",
               "files": [
                 {
-                  "url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI_V_4_20261106.xls",
+                  "url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI_V_4_20261218.xls",
                   "local_file": "hf/raw/catalogos/anexo-20/factura-electronica/version-4-0/catCFDI.xls",
-                  "hash": "6249e37275ce164a1c4ac44e726dcd60858dac5c5604ff6c9ab06005a9199e1a"
+                  "hash": "21a8eeaf7d406b44311bc6c0808b06300bdfe76996f6af67d45def96171d3ad3"
                 }
               ]
             }
@@ -252,13 +252,13 @@
               "hash": "e212743a3f6e08e5e3ac6ea4a2fd25c0bf50c6fff53dcfdf40c07b1bd30cc221"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/aerolineas/aerolineas.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/aerolineas/aerolineas.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/aerolineas/version-1-0-revision-a/aerolineas.xsd",
               "hash": "ccc233b428cc1379f790c5c4af9339da6957283ead4106ce1705518ea3f83cca"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/aerolineas/aerolineas.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/aerolineas/aerolineas.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/aerolineas/version-1-0-revision-a/aerolineas.xslt",
               "hash": "b197afab9535802b04d5e614a2320c10b8b67180e97f120b51d7bb60e61e028d"
@@ -290,13 +290,13 @@
               "hash": "ca51822c1b72117b82559e7cc0dd898997d941f8231fb9c436af2924ed839bd1"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/cfdiregistrofiscal/cfdiregistrofiscal.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/cfdiregistrofiscal/cfdiregistrofiscal.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/cfdi-registro-fiscal/version-1-0/cfdiregistrofiscal.xsd",
               "hash": "6a877c2d4ed4cc063daea791d3f0477e15c01b1771a4c9db37c508e9443eb7bb"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/cfdiregistrofiscal/cfdiregistrofiscal.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/cfdiregistrofiscal/cfdiregistrofiscal.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/cfdi-registro-fiscal/version-1-0/cfdiregistrofiscal.xslt",
               "hash": "6f47783bfeafa3920cbb452a3adee0239efd2250c13b9d91d242930416d1dee2"
@@ -328,13 +328,13 @@
               "hash": "6c35f136351ed75901908adbd42cb2cb586f0ff430d6fb437c7174b71ad1cd11"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/CartaPorte/CartaPorte31.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/CartaPorte/CartaPorte31.xsd",
               "last_modified": "2024-06-17",
               "local_file": "hf/raw/catalogos/complementos/carta-porte/version-3-1/CartaPorte31.xsd",
               "hash": "31d40c4d96aea02b038b9a91db3b3a032310a037922ca663645177a6ab76a168"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/CartaPorte/CartaPorte31.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/CartaPorte/CartaPorte31.xslt",
               "last_modified": "2024-06-17",
               "local_file": "hf/raw/catalogos/complementos/carta-porte/version-3-1/CartaPorte31.xslt",
               "hash": "6ef3db6a004a7b27014bf8f03b9762f337479f0694525b193eaa9e3ff058fa0f"
@@ -348,24 +348,24 @@
           },
           "catalogos": {
             "xls": {
-              "source_url": "https://ampocdevbuk01a.s3.us-east-1.amazonaws.com/Catalogos_Carta_Porte31_2db736cf0c.xls",
-              "last_modified": "2026-01-15",
+              "source_url": "https://ampocdevbuk01a.s3.us-east-1.amazonaws.com/Catalogos_Carta_Porte31_ccb58663f4.xls",
+              "last_modified": "2026-12-15",
               "files": [
                 {
-                  "url": "https://ampocdevbuk01a.s3.us-east-1.amazonaws.com/Catalogos_Carta_Porte31_2db736cf0c.xls",
+                  "url": "https://ampocdevbuk01a.s3.us-east-1.amazonaws.com/Catalogos_Carta_Porte31_ccb58663f4.xls",
                   "local_file": "hf/raw/catalogos/complementos/carta-porte/version-3-1/Catalogos_Carta_Porte.xls",
-                  "hash": "c457a7d67be11c2557fbe1dfa3d30a8450c5312d4b9ef06b094a3d7ca26415ad"
+                  "hash": "acf8854b150a3711de7c3364ae8d395a768320306c9d105c819573a1caf09354"
                 }
               ]
             },
             "xsd": {
-              "source_url": "http://www.sat.gob.mx/sitio_internet/cfd/catalogos/CartaPorte/catCartaPorte.xsd",
-              "last_modified": "2026-01-13",
+              "source_url": "https://www.sat.gob.mx/sitio_internet/cfd/catalogos/CartaPorte/catCartaPorte.xsd",
+              "last_modified": "2026-12-15",
               "files": [
                 {
-                  "url": "http://www.sat.gob.mx/sitio_internet/cfd/catalogos/CartaPorte/catCartaPorte.xsd",
+                  "url": "https://www.sat.gob.mx/sitio_internet/cfd/catalogos/CartaPorte/catCartaPorte.xsd",
                   "local_file": "hf/raw/catalogos/complementos/carta-porte/version-3-1/catCartaPorte.xsd",
-                  "hash": "d2281b5fbe4149141324ba30aba983d0e6c6a619992b620d3a54644f03f66d12"
+                  "hash": "42b39de41b1e1041b945ad79921723d1552c85117f5eda3ffdb639ba64683a05"
                 }
               ]
             }
@@ -389,13 +389,13 @@
               "hash": "5a2ec436ee00f422739b897db919d455a772019196aac27c4ed8d77f777b6fdb"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/certificadodestruccion/certificadodedestruccion.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/certificadodestruccion/certificadodedestruccion.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/certificado-de-destruccion/version-1-0-revision-a/certificadodedestruccion.xsd",
               "hash": "6cadeacbf25cf428d9a755db6434d17d61a983c076cfe3ec98d12abb48077734"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/certificadodestruccion/certificadodedestruccion.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/certificadodestruccion/certificadodedestruccion.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/certificado-de-destruccion/version-1-0-revision-a/certificadodedestruccion.xslt",
               "hash": "e4b09099c1453b47bb286a69b05e60d5a5bccaaac466a4a2aebf788601f69349"
@@ -474,9 +474,9 @@
                   "hash": "f1f9c2b6b6fccb9b695ef790587785d53d1dbce914f09981260440a4f30df3d8"
                 },
                 {
-                  "url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/c_FraccionArancelaria_20240513.xls",
-                  "local_file": "hf/raw/catalogos/complementos/comercio-exterior/version-1-1/c_FraccionArancelaria_20240513.xls",
-                  "hash": "d05ed4431731f5e5620da61c5d770b4ec2caae3a4723cbb3a49ff1b68eba6a4b"
+                  "url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/c_FraccionArancelaria_20261215.xls",
+                  "local_file": "hf/raw/catalogos/complementos/comercio-exterior/version-1-1/c_FraccionArancelaria_20261215.xls",
+                  "hash": "d918cc141cb215cef73f74f128b7eed132f95739540db8b7eb611542e3bc7e2d"
                 },
                 {
                   "url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/c_INCOTERM20.xls",
@@ -573,9 +573,9 @@
                   "hash": "f1f9c2b6b6fccb9b695ef790587785d53d1dbce914f09981260440a4f30df3d8"
                 },
                 {
-                  "url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/c_FraccionArancelaria_20240513.xls",
-                  "local_file": "hf/raw/catalogos/complementos/comercio-exterior/version-2-0/c_FraccionArancelaria_20240513.xls",
-                  "hash": "d05ed4431731f5e5620da61c5d770b4ec2caae3a4723cbb3a49ff1b68eba6a4b"
+                  "url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/c_FraccionArancelaria_20261215.xls",
+                  "local_file": "hf/raw/catalogos/complementos/comercio-exterior/version-2-0/c_FraccionArancelaria_20261215.xls",
+                  "hash": "d918cc141cb215cef73f74f128b7eed132f95739540db8b7eb611542e3bc7e2d"
                 },
                 {
                   "url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/c_INCOTERM20.xls",
@@ -637,13 +637,13 @@
               "hash": "77d4173104f75416a9fb1ce6c8dcfeee96696d9dd5748b8f3dea2ffc8277ebd7"
             },
             "xsd": {
-              "url": "https://d1kv9jqywn0dfi.cloudfront.net/sitio_internet/cfd/ComercioExterior20/ComercioExterior20.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/ComercioExterior20/ComercioExterior20.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/comercio-exterior/version-2-0-revision-a/ComercioExterior20.xsd",
               "hash": "08c569b109dfd7ac95fea9b6d6861b2493f617280149d4eaa5b1adbd325e009b"
             },
             "xslt": {
-              "url": "https://d1kv9jqywn0dfi.cloudfront.net/sitio_internet/cfd/ComercioExterior20/ComercioExterior20.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/ComercioExterior20/ComercioExterior20.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/comercio-exterior/version-2-0-revision-a/ComercioExterior20.xslt",
               "hash": "b7540d6878c8d1e14b3d7f8a8bf3889dc03b0dfb6dfbfc6d6b30e27a094b8446"
@@ -657,13 +657,13 @@
           },
           "catalogos": {
             "xsd": {
-              "source_url": "https://d1kv9jqywn0dfi.cloudfront.net/sitio_internet/cfd/catalogos/ComExt/catComExt.xsd",
+              "source_url": "https://www.sat.gob.mx/sitio_internet/cfd/catalogos/ComExt/catComExt.xsd",
               "last_modified": null,
               "files": [
                 {
-                  "url": "https://d1kv9jqywn0dfi.cloudfront.net/sitio_internet/cfd/catalogos/ComExt/catComExt.xsd",
+                  "url": "https://www.sat.gob.mx/sitio_internet/cfd/catalogos/ComExt/catComExt.xsd",
                   "local_file": "hf/raw/catalogos/complementos/comercio-exterior/version-2-0-revision-a/catComExt.xsd",
-                  "hash": "6c2d60cb8f92810db0fc82b83571d714244bc701b510d9fac4021c2b99dfcfbb"
+                  "hash": "2ec2bd0d80f051c46cd05467aa30ab0c1017964e9a0529711b99cac9ac15d466"
                 }
               ]
             }
@@ -687,13 +687,13 @@
               "hash": "7e8bae411197adde42e331b9cf708a6bbb3f0f9df0cfdcaaa2a274c90004cde5"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/divisas/divisas.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/divisas/divisas.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/compra-venta-de-divisas/version-1-0-revision-a/divisas.xsd",
               "hash": "02e756b0195a7b75a53da4c4694a185630969b56cfbdc71fc2b3827a91bc49eb"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/divisas/divisas.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/divisas/divisas.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/compra-venta-de-divisas/version-1-0-revision-a/divisas.xslt",
               "hash": "64e24ea80b61f6a48ab242875e66877a49449286140187a668aa88241464640e"
@@ -725,13 +725,13 @@
               "hash": "1ed44b43a05139b15f2b5cc822ecf2838c5c39c63e0914bade89f26d9a57b542"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/consumodecombustibles/consumodeCombustibles11.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/consumodecombustibles/consumodeCombustibles11.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/consumo-de-combustibles/version-1-1-revision-b/consumodeCombustibles11.xsd",
               "hash": "da84fd7b45f007773641ccc13c2cd2aa81fa09de951da5ebd5ae8618a38b645b"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/consumodecombustibles/consumodeCombustibles11.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/consumodecombustibles/consumodeCombustibles11.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/consumo-de-combustibles/version-1-1-revision-b/consumodeCombustibles11.xslt",
               "hash": "f43a77f25aba6ea7ce48769a5c700d2edce78e75914fbe866eafdb816ac2a9c1"
@@ -756,11 +756,11 @@
               ]
             },
             "xsd": {
-              "source_url": "http://www.sat.gob.mx/sitio_internet/cfd/catalogos/Combustible/catCombustible.xsd",
+              "source_url": "https://www.sat.gob.mx/sitio_internet/cfd/catalogos/Combustible/catCombustible.xsd",
               "last_modified": null,
               "files": [
                 {
-                  "url": "http://www.sat.gob.mx/sitio_internet/cfd/catalogos/Combustible/catCombustible.xsd",
+                  "url": "https://www.sat.gob.mx/sitio_internet/cfd/catalogos/Combustible/catCombustible.xsd",
                   "local_file": "hf/raw/catalogos/complementos/consumo-de-combustibles/version-1-1-revision-b/catCombustible.xsd",
                   "hash": "eae3bc697cda96b169d3b85ec375d66dc343eb244ed1f8341c779e5417680fb3"
                 }
@@ -786,13 +786,13 @@
               "hash": "bfa532a5e368ba2fcdfabebb2004acb86dbd55331e195504f82494de5607e350"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/donat/donat11.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/donat/donat11.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/donatarias/version-1-1-revision-a/donat11.xsd",
               "hash": "05747323d06d42578a2c40d85b402f9e66df8328274875286bec85c19b3c0cff"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/donat/donat11.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/donat/donat11.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/donatarias/version-1-1-revision-a/donat11.xslt",
               "hash": "608a65b07c5841857562026c244c81f9cf3ddd32ff1d28bebab347bb4230fee3"
@@ -824,13 +824,13 @@
               "hash": "3210587141699381316eaaa9d7887381b7db9f88c1ba64c253adfdcbac4d509b"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/EstadoDeCuentaCombustible/ecc12.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/EstadoDeCuentaCombustible/ecc12.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/estado-de-cuenta-de-combustibles-para-monederos-electronicos/version-1-2-revision-b/ecc12.xsd",
               "hash": "00f41b18f378440c3d07e51ef150d24f0eb699fb53ab374742aa55dcf278c178"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/EstadoDeCuentaCombustible/ecc12.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/EstadoDeCuentaCombustible/ecc12.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/estado-de-cuenta-de-combustibles-para-monederos-electronicos/version-1-2-revision-b/ecc12.xslt",
               "hash": "ad76f5a5c726df61fe82c1db5e3a189b1026fa0cd87518ea225498e24f4014fb"
@@ -855,11 +855,11 @@
               ]
             },
             "xsd": {
-              "source_url": "http://www.sat.gob.mx/sitio_internet/cfd/catalogos/Combustible/catCombustible.xsd",
+              "source_url": "https://www.sat.gob.mx/sitio_internet/cfd/catalogos/Combustible/catCombustible.xsd",
               "last_modified": null,
               "files": [
                 {
-                  "url": "http://www.sat.gob.mx/sitio_internet/cfd/catalogos/Combustible/catCombustible.xsd",
+                  "url": "https://www.sat.gob.mx/sitio_internet/cfd/catalogos/Combustible/catCombustible.xsd",
                   "local_file": "hf/raw/catalogos/complementos/estado-de-cuenta-de-combustibles-para-monederos-electronicos/version-1-2-revision-b/catCombustible.xsd",
                   "hash": "eae3bc697cda96b169d3b85ec375d66dc343eb244ed1f8341c779e5417680fb3"
                 }
@@ -1002,13 +1002,13 @@
               "hash": "67591021a7d963808f77b7c6fd48b4c3840440bf7efac948c4c9667ff87a44cc"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/ine/ine11.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/ine/ine11.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/ine/version-1-1-revision-b/ine11.xsd",
               "hash": "e12a1a7670af335c07ea33d33f79c0045a33333f544969c6e2e4eb19c63aaaf9"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/ine/ine11.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/ine/ine11.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/ine/version-1-1-revision-b/ine11.xslt",
               "hash": "4098bf77bfee89e870604b7bc96ba4bdb19df78341f5e0cbffdd094eb916bcad"
@@ -1052,13 +1052,13 @@
               "hash": "0358a74afda661e876978522b66385ccfdef61370d7e326b07a39d599be7c0c6"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/leyendasFiscales/leyendasFisc.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/leyendasFiscales/leyendasFisc.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/leyendas-fiscales/version-1-0-revision-a/leyendasFisc.xsd",
               "hash": "9ef0b6fbc63fae02c74f1c310242be0290196b6a1ff2eb7d337022bbaf97212c"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/leyendasFiscales/leyendasFisc.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/leyendasFiscales/leyendasFisc.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/leyendas-fiscales/version-1-0-revision-a/leyendasFisc.xslt",
               "hash": "1588e059a3fdfc29bcca4de27f99dcf52abbaa7d815f428f2353a3105f52328c"
@@ -1090,13 +1090,13 @@
               "hash": "c9c8f49da682e2556cf72c2a1d1d5f110818e83e610a2a8bb55a63c62e2d5c56"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/notariospublicos/notariospublicos.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/notariospublicos/notariospublicos.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/notarios-publicos/version-1-0-revision-a/notariospublicos.xsd",
               "hash": "70e6d02fcafdd6a61c0bb04573cc5f14742967ecc7ac00c92192cb449722c116"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/notariospublicos/notariospublicos.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/notariospublicos/notariospublicos.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/notarios-publicos/version-1-0-revision-a/notariospublicos.xslt",
               "hash": "7d2609b4b2977ace634d022e83f49bb20534bf137d7bdba014a40ee4b85e1d21"
@@ -1140,13 +1140,13 @@
               "hash": "ac35e0834176149414d5a35859576ec9106567ef804dcbe3754b11f10c48fdbd"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/arteantiguedades/obrasarteantiguedades.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/arteantiguedades/obrasarteantiguedades.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/obras-de-arte-plasticas-y-antig-edades/version-1-0-revision-a/obrasarteantiguedades.xsd",
               "hash": "9163cb74fd4ff45d1189bc16762c8c2d8c78054a6b64b5e31acab1fb11178f2f"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/arteantiguedades/obrasarteantiguedades.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/arteantiguedades/obrasarteantiguedades.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/obras-de-arte-plasticas-y-antig-edades/version-1-0-revision-a/obrasarteantiguedades.xslt",
               "hash": "0823ab4e0ad86ffc6b674680981f4471a60c8ab72431b8dedacd08b1e61ba8e8"
@@ -1190,13 +1190,13 @@
               "hash": "1fbc23df84f7688eb7d69676e06856ac9c12ed501fe6c670abedb51afaa964d6"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/implocal/implocal.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/implocal/implocal.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/otros-derechos-e-impuestos/version-1-0-revision-a/implocal.xsd",
               "hash": "c377fe22b3d96cc6f719cbc4264c6d5754be351339deb48cfe7c004fefe62d1b"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/implocal/implocal.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/implocal/implocal.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/otros-derechos-e-impuestos/version-1-0-revision-a/implocal.xslt",
               "hash": "f99e91c983b7a43b72dc41129afca7342a30e6e45de71b34f7d4e5b6154439d4"
@@ -1228,13 +1228,13 @@
               "hash": "d83a3f05ef65d9377180bcd027a448f5b48557a78eb15adfe3099dcbe2dc78d3"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/pagoenespecie/pagoenespecie.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/pagoenespecie/pagoenespecie.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/pago-en-especie/version-1-0-revision-a/pagoenespecie.xsd",
               "hash": "5671528963ce1b3b2707ca302c3f22e5b822d180e5a0047f9d8315562fea97d4"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/pagoenespecie/pagoenespecie.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/pagoenespecie/pagoenespecie.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/pago-en-especie/version-1-0-revision-a/pagoenespecie.xslt",
               "hash": "685854e25f091ebcb95a4865a7df80630949b2f400e47676ff8dfa2f3019a404"
@@ -1266,13 +1266,13 @@
               "hash": "4de3d61db007f09904d01e51add7d3b63986d7affadebde417ec04f52d5070bb"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/pfic/pfic.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/pfic/pfic.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/persona-fisica-integrante-de-coordinado/version-1-0-revision-a/pfic.xsd",
               "hash": "7484c2a2e8e0cde3a1e96b5f9d384546d016c35fd2d2712ead85822b41664023"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/pfic/pfic.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/pfic/pfic.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/persona-fisica-integrante-de-coordinado/version-1-0-revision-a/pfic.xslt",
               "hash": "5f18f835cf6007e92b156ad4cc65ab9167becdcfb1742f6cd655fd2f173e8b1b"
@@ -1426,13 +1426,13 @@
               "hash": "36460a2a24cbca3ade1dd33a0d0ceb1d01d0465bc4ca06f8543d62bffe9d5c46"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/renovacionysustitucionvehiculos/renovacionysustitucionvehiculos.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/renovacionysustitucionvehiculos/renovacionysustitucionvehiculos.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/renovacion-y-sustitucion-de-vehiculos/version-1-0-revision-a/renovacionysustitucionvehiculos.xsd",
               "hash": "d615e4f441163a357108e9a5a0c8dc93f47994d66daeeb0506219886afc4391f"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/renovacionysustitucionvehiculos/renovacionysustitucionvehiculos.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/renovacionysustitucionvehiculos/renovacionysustitucionvehiculos.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/renovacion-y-sustitucion-de-vehiculos/version-1-0-revision-a/renovacionysustitucionvehiculos.xslt",
               "hash": "1cda351ecbe8c4ddb4c6bb6508e7ea9c36b11627317870f04939765274979aba"
@@ -1476,13 +1476,13 @@
               "hash": "062e1fb1edfdd3d39337c3b2a7983aa9bd82c572270ceaaa2806ca7bd90020d1"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/detallista/detallista.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/detallista/detallista.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/sector-de-ventas-al-detalle/version-1-3-1-revision-a/detallista.xsd",
               "hash": "7b960bb3a6be4aaecf02cc7bd6d428527e88f278df5e550bf7ff0f562ebd20b5"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/detallista/detallista.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/detallista/detallista.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/sector-de-ventas-al-detalle/version-1-3-1-revision-a/detallista.xslt",
               "hash": "e09906ef78afc077aa3318ca87bf2469e8570f97299d2f0237a2bc81da1e5e12"
@@ -1514,13 +1514,13 @@
               "hash": "3c9f5ca9045205b4cde282dddd981be55c024a7576e03462c6202422989c7887"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/servicioparcialconstruccion/servicioparcialconstruccion.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/servicioparcialconstruccion/servicioparcialconstruccion.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/servicios-parciales-de-construccion/version-1-0-revision-a/servicioparcialconstruccion.xsd",
               "hash": "9cf8c32f9dcefb4a20203b879811a36d8317f66b6b3f3a09dd98a088ea76958b"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/servicioparcialconstruccion/servicioparcialconstruccion.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/servicioparcialconstruccion/servicioparcialconstruccion.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/servicios-parciales-de-construccion/version-1-0-revision-a/servicioparcialconstruccion.xslt",
               "hash": "692f0470dd0fd57e4c6ea87012296b78d67c31b00c3120eaba446d29219b29e4"
@@ -1564,13 +1564,13 @@
               "hash": "b3b6d63a97c859a31d7aacf0fe17b2d58207280df6f06caff3ceaf79954cf4bd"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/timbre-fiscal-digital/version-1-1/TimbreFiscalDigitalv11.xsd",
               "hash": "fb3d061fe9914500bef8beb3ea2e8722ee8a8224fa3af63643877a64c0ea05f7"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/cadenaoriginal_TFD_1_1.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/cadenaoriginal_TFD_1_1.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/timbre-fiscal-digital/version-1-1/cadenaoriginal_TFD_1_1.xslt",
               "hash": "d7807e936d5a768cec5dca7a35a8b6dd515287083ca9dd7424c1b722c4b0d5a6"
@@ -1602,13 +1602,13 @@
               "hash": "d8d0c6dedd74d445362cd8dcb138b0919baf3d55c362cf713581019ad69501ec"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/TuristaPasajeroExtranjero/TuristaPasajeroExtranjero.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/TuristaPasajeroExtranjero/TuristaPasajeroExtranjero.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/turista-pasajero-extranjero/version-1-0-revision-a/TuristaPasajeroExtranjero.xsd",
               "hash": "14a93ca6bd66c8f8e1fc90429b6232032cd827d8a92353583d69a8241e76a8da"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/TuristaPasajeroExtranjero/TuristaPasajeroExtranjero.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/TuristaPasajeroExtranjero/TuristaPasajeroExtranjero.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/turista-pasajero-extranjero/version-1-0-revision-a/TuristaPasajeroExtranjero.xslt",
               "hash": "5a65dd5bd8d340fdc547b92ff2797199a97674bf2c78feacb69186c91338a68b"
@@ -1640,13 +1640,13 @@
               "hash": "234217d49fd1bfdeb5fb75e9bda4913a51100d1518c3691b12861310d70f0f4f"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/valesdedespensa/valesdedespensa.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/valesdedespensa/valesdedespensa.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/vales-de-despensa/version-1-0-revision-a/valesdedespensa.xsd",
               "hash": "736aaa9335077c22dcb933e0496c0abab6d6f1b6b71b2f91aead6321a9c43970"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/valesdedespensa/valesdedespensa.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/valesdedespensa/valesdedespensa.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/vales-de-despensa/version-1-0-revision-a/valesdedespensa.xslt",
               "hash": "dff69b6c188c1332b6908936767050121571952a09b99f881c39e41773392b92"
@@ -1678,13 +1678,13 @@
               "hash": "9e9c298781ffd5e801f080d62777e2f6aaec911279283093d8dc534ae8294e9d"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/vehiculousado/vehiculousado.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/vehiculousado/vehiculousado.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/vehiculos-usados/version-1-0-revision-est/vehiculousado.xsd",
               "hash": "5ca3bb7b224250648e51042eb4bae02eee57266cf33b4ab8a15aefed2a61e90a"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/vehiculousado/vehiculousado.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/vehiculousado/vehiculousado.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos/vehiculos-usados/version-1-0-revision-est/vehiculousado.xslt",
               "hash": "683b2a66cfd07d67f3c19c48499692e648079d663475f2f04f14d37131a29235"
@@ -1716,13 +1716,13 @@
               "hash": "ce226904963cb0c3ec6c9bf348f2358f486cac38fdd7faeeffc5c81bfa38b851"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/hidrocarburospetroliferos.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/hidrocarburospetroliferos.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-concepto/hidrocarburos-y-petroliferos/version-1-0-revision-b/hidrocarburospetroliferos.xsd",
               "hash": "650ad6fd305350c081384a6c018f55e404b32e4e9c5a1c4e90ff99eb8eb4589b"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/HidrocarburosPetro/hidrocarburospetroliferos.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/HidrocarburosPetro/hidrocarburospetroliferos.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-concepto/hidrocarburos-y-petroliferos/version-1-0-revision-b/hidrocarburospetroliferos.xslt",
               "hash": "b212b9df8119de4278a24d5258b27ac295746b7476cc6aef969a3ad1d6c55a4b"
@@ -1747,11 +1747,11 @@
               ]
             },
             "xsd": {
-              "source_url": "http://www.sat.gob.mx/sitio_internet/cfd/catalogos/HidrocarburosPetro/catHidroYPetro.xsd",
+              "source_url": "https://www.sat.gob.mx/sitio_internet/cfd/catalogos/HidrocarburosPetro/catHidroYPetro.xsd",
               "last_modified": null,
               "files": [
                 {
-                  "url": "http://www.sat.gob.mx/sitio_internet/cfd/catalogos/HidrocarburosPetro/catHidroYPetro.xsd",
+                  "url": "https://www.sat.gob.mx/sitio_internet/cfd/catalogos/HidrocarburosPetro/catHidroYPetro.xsd",
                   "local_file": "hf/raw/catalogos/complementos-concepto/hidrocarburos-y-petroliferos/version-1-0-revision-b/catHidroYPetro.xsd",
                   "hash": "1601b6ce2821b44fe80fe9f11e0404704e30f439072789e272b968339039ffa6"
                 }
@@ -1777,13 +1777,13 @@
               "hash": "614072c5ed01f5665697d410250450dafd5a1d38a609eb9c3956f15b47658719"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/iedu/iedu.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/iedu/iedu.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-concepto/instituciones-educativas-privadas/version-1-0-revision-a/iedu.xsd",
               "hash": "743427a93f049aa091a958212eca70213e6b2cfc9f192f6ab9c4df86ce462cbd"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/iedu/iedu.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/iedu/iedu.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-concepto/instituciones-educativas-privadas/version-1-0-revision-a/iedu.xslt",
               "hash": "ef5e7e6cc0666cfc67d0c41ad865c2a044947289013ca2add0f89dea7fde667f"
@@ -1815,13 +1815,13 @@
               "hash": "1e537b3aece27dc255d20a14ab9a290ac7aa641305a5bccd138c97e91f861685"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/ventavehiculos/ventavehiculos11.xsd",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/ventavehiculos/ventavehiculos11.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-concepto/venta-de-vehiculos/version-1-1-revision-a/ventavehiculos11.xsd",
               "hash": "ccdbf9f5d01140387d5be19f57622c14da63adbb03db6f92beace5f4142b9af4"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/sitio_internet/cfd/ventavehiculos/ventavehiculos11.xslt",
+              "url": "https://www.sat.gob.mx/sitio_internet/cfd/ventavehiculos/ventavehiculos11.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-concepto/venta-de-vehiculos/version-1-1-revision-a/ventavehiculos11.xslt",
               "hash": "77a103915ea66d6ade5a23e5db7e3c66467abf744acef5f9ac8cafdc16362c7d"
@@ -1853,13 +1853,13 @@
               "hash": "39be57203f7d5258b00578261c6965307a2b8f40cfcbbc493a9af39d0bdf2719"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/arrendamientoenfideicomiso/arrendamientoenfideicomiso.xsd",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/arrendamientoenfideicomiso/arrendamientoenfideicomiso.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/arrendamiento-en-fideicomiso/version-1-0-revision-a/arrendamientoenfideicomiso.xsd",
               "hash": "0e3d837deb319fa5f77fbccd6853141c593ad9a8c31980acb0e5d767298585d3"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/arrendamientoenfideicomiso/arrendamientoenfideicomiso.xslt",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/arrendamientoenfideicomiso/arrendamientoenfideicomiso.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/arrendamiento-en-fideicomiso/version-1-0-revision-a/arrendamientoenfideicomiso.xslt",
               "hash": "ffc67e933bb4542574347979330f37f1b02573751e7e6a397d138a8444684498"
@@ -1891,13 +1891,13 @@
               "hash": "a3230eeaddc5674fb0cbb33176b68c25b7150d222c493fbbf3412c92cac42f6f"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/dividendos/dividendos.xsd",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/dividendos/dividendos.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/dividendos/version-1-0-revision-a/dividendos.xsd",
               "hash": "e5cef9d2cac98e7edfa4cc67af3e04bdb16bdc8ecb77808b274a706f3bd9cbae"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/dividendos/dividendos.xslt",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/dividendos/dividendos.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/dividendos/version-1-0-revision-a/dividendos.xslt",
               "hash": "644db84efb02c5775afb51a4a49e6e869ccc4c69ac50bdd1981ab456c9121fab"
@@ -1929,13 +1929,13 @@
               "hash": "211d2311d70da039a2d284b290e78a7fd49db867b5a4b9ea91fb76575cb37bd7"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/enajenaciondeacciones/enajenaciondeacciones.xsd",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/enajenaciondeacciones/enajenaciondeacciones.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/enajenacion-de-acciones/version-1-0-revision-a/enajenaciondeacciones.xsd",
               "hash": "68520906ed7d53d67ffa37f6089973a0624ca72642b03ec4338d641600e8eaa4"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/enajenaciondeacciones/enajenaciondeacciones.xslt",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/enajenaciondeacciones/enajenaciondeacciones.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/enajenacion-de-acciones/version-1-0-revision-a/enajenaciondeacciones.xslt",
               "hash": "df6b302ac7a47289c9ca1c5093f3d156d596286d9449f0cb673d16fa2f4e4df9"
@@ -1967,13 +1967,13 @@
               "hash": "764e40b0e5bfee6337bc852632cdc61e72facc0585966beeed27efdb0a9e34ee"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/fideicomisonoempresarial/fideicomisonoempresarial.xsd",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/fideicomisonoempresarial/fideicomisonoempresarial.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/fideicomisos-no-empresariales/version-1-0-revision-a/fideicomisonoempresarial.xsd",
               "hash": "92279c1391c913450b89a667b53a852cd1d1e954fd28e609ad3bcff85b78b8e0"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/fideicomisonoempresarial/fideicomisonoempresarial.xslt",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/fideicomisonoempresarial/fideicomisonoempresarial.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/fideicomisos-no-empresariales/version-1-0-revision-a/fideicomisonoempresarial.xslt",
               "hash": "656d03facc2c0981b9644706d4bacf0a01cc1f13c2d2b1551091270c08710be3"
@@ -2005,13 +2005,13 @@
               "hash": "829c39f721a76976f58bd880f8050843b2f9d81cc63973f6b7947b1321ead12f"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/intereses/intereses.xsd",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/intereses/intereses.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/intereses/version-1-0-revision-a/intereses.xsd",
               "hash": "7066090f2786926f2e593ec4eeb3bd689896ee871a5bdd1bd894f883b327b52a"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/intereses/intereses.xslt",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/intereses/intereses.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/intereses/version-1-0-revision-a/intereses.xslt",
               "hash": "1e7e4da0b66b63e55681658be203a766038bd4133479b410809f6408f7adc6e3"
@@ -2043,13 +2043,13 @@
               "hash": "b0837f8ffc7f2b1edff7c1cafba449ba45cdf78aa8abe68f3e93b4605d4d8b39"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/intereseshipotecarios/intereseshipotecarios.xsd",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/intereseshipotecarios/intereseshipotecarios.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/intereses-hipotecarios/version-1-0-revision-a/intereseshipotecarios.xsd",
               "hash": "234f59fb6d4857c46b3bf81c79e999926fba41fda8980ccd0e1da6adb1c2a014"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/intereseshipotecarios/intereseshipotecarios.xslt",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/intereseshipotecarios/intereseshipotecarios.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/intereses-hipotecarios/version-1-0-revision-a/intereseshipotecarios.xslt",
               "hash": "edb6860e7859c374d1a917c2cc3ebf637d6e78a9131aaa78c73219423b541ad4"
@@ -2081,13 +2081,13 @@
               "hash": "060c997ca9713cd0039f4ca60e372bfb52baf3acba437755df1256036fa17324"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/operacionesconderivados/operacionesconderivados.xsd",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/operacionesconderivados/operacionesconderivados.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/operaciones-con-derivados/version-1-0-revision-a/operacionesconderivados.xsd",
               "hash": "a726d254ce20a38f89c15cb5520fc0466c50f59fb2b63ae7842102c0eaee1f7c"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/operacionesconderivados/operacionesconderivados.xslt",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/operacionesconderivados/operacionesconderivados.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/operaciones-con-derivados/version-1-0-revision-a/operacionesconderivados.xslt",
               "hash": "73b42b6d44fa95051b0ef8cea776a6325a819ed79fdf07be64eb35c2e4ab8a13"
@@ -2119,13 +2119,13 @@
               "hash": "001c7b2e7181614ae6aac7b5ee737f04c6c5b1d4efa9ac1445af3a68249e9951"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/pagosaextranjeros/pagosaextranjeros.xsd",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/pagosaextranjeros/pagosaextranjeros.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/pagos-a-extranjeros/version-1-0-revision-b/pagosaextranjeros.xsd",
               "hash": "92152253b90b93fea9c1b90f875e5378613c03fec0082d5e07b91ac1aef00ea1"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/pagosaextranjeros/pagosaextranjeros.xslt",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/pagosaextranjeros/pagosaextranjeros.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/pagos-a-extranjeros/version-1-0-revision-b/pagosaextranjeros.xslt",
               "hash": "7f859ddaa3efbeba4165f89906f89051b3c14cb21e477b59bc4ae27cbe530383"
@@ -2207,13 +2207,13 @@
               "hash": "d8fd3a68be24187c7157ee60e6965bd36ae52dd3bdd07519418e2c33da998920"
             },
             "xsd": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/premios/premios.xsd",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/premios/premios.xsd",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/premios/version-1-0-revision-a/premios.xsd",
               "hash": "35d6bad53cb429e8c0b707945a5979ebb65ce5f6c0cba804af3097f4e931e5c8"
             },
             "xslt": {
-              "url": "http://www.sat.gob.mx/esquemas/retencionpago/1/premios/premios.xslt",
+              "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/premios/premios.xslt",
               "last_modified": null,
               "local_file": "hf/raw/catalogos/complementos-retenciones/premios/version-1-0-revision-a/premios.xslt",
               "hash": "a005c62b350be601bd57cec1a15817453ba5e3c423a86afe67326b965d0c3e06"
