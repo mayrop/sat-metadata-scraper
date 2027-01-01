@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30T18:26:55.245537",
+  "scraped_at": "2027-01-01T16:20:22.920689",
   "complementos": [
     {
       "name": "Factura de retenciones e información de pagos (Anexo 20)",
@@ -222,13 +222,13 @@
               ]
             },
             "xls": {
-              "source_url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI_V_4_20261218.xls",
-              "last_modified": "2026-12-18",
+              "source_url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI_V_4_20261231.xls",
+              "last_modified": "2026-12-31",
               "files": [
                 {
-                  "url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI_V_4_20261218.xls",
+                  "url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI_V_4_20261231.xls",
                   "local_file": "hf/raw/catalogos/anexo-20/factura-electronica/version-4-0/catCFDI.xls",
-                  "hash": "21a8eeaf7d406b44311bc6c0808b06300bdfe76996f6af67d45def96171d3ad3"
+                  "hash": "cd6fc3e53dc89fc65766a36db3ab1f053ab7142e3ee902e8d9e93039f58fb40f"
                 }
               ]
             }
@@ -1356,31 +1356,31 @@
       "versions": [
         {
           "version": "1.2",
-          "revision": "E",
+          "revision": "F",
           "files": {
             "estandar": {
-              "url": "https://ampocdevbuk01a.s3.us-east-1.amazonaws.com/Estandar_nomina12_f8dc822bb2.pdf",
-              "last_modified": "2025-12-02",
-              "local_file": "hf/raw/catalogos/complementos/recibo-de-pago-de-nomina/version-1-2-revision-e/Estandar_nomina12_f8dc822bb2.pdf",
-              "hash": "b0af9981e1e5494ebf702cdff2373c5c204521f73d2f7deb52cf61b9fa013561"
+              "url": "https://wwwmatnp.sat.gob.mx/portal/public/archivist/public/Estandar_nomina12_e6f46610f9.pdf",
+              "last_modified": "2026-12-30",
+              "local_file": null,
+              "hash": null
             },
             "xsd": {
               "url": "http://www.sat.gob.mx/sitio_internet/cfd/nomina/nomina12.xsd",
               "last_modified": "2021-12-29",
-              "local_file": "hf/raw/catalogos/complementos/recibo-de-pago-de-nomina/version-1-2-revision-e/nomina12.xsd",
+              "local_file": "hf/raw/catalogos/complementos/recibo-de-pago-de-nomina/version-1-2-revision-f/nomina12.xsd",
               "hash": "ac5db22ceee35c2224aad8745a3ab968c9c3d04d36adb50d056c83c4c1a29083"
             },
             "xslt": {
               "url": "http://www.sat.gob.mx/sitio_internet/cfd/nomina/nomina12.xslt",
               "last_modified": "2016-11-01",
-              "local_file": "hf/raw/catalogos/complementos/recibo-de-pago-de-nomina/version-1-2-revision-e/nomina12.xslt",
+              "local_file": "hf/raw/catalogos/complementos/recibo-de-pago-de-nomina/version-1-2-revision-f/nomina12.xslt",
               "hash": "4130bdb7f62d0987caa5af754ca0704c9e2693e3b454adfff02ba6146d673a08"
             },
             "matriz": {
-              "url": "https://ampocdevbuk01a.s3.us-east-1.amazonaws.com/Matriz_Errores_Nomina_v12_Rev_E_de80469d51.xls",
-              "last_modified": "2025-12-02",
-              "local_file": "hf/raw/catalogos/complementos/recibo-de-pago-de-nomina/version-1-2-revision-e/Matriz_Errores_Nomina_v12_Rev_E.xls",
-              "hash": "285a18b3c0c4cc1c895252ecc1d3fcf6aa18f6e83b6f4af0c6e0968d84a6a53e"
+              "url": "https://wwwmatnp.sat.gob.mx/portal/public/archivist/public/Matriz_Errores_Nomina_v12_Rev_F_61ce8cae57.xls",
+              "last_modified": "2026-12-30",
+              "local_file": null,
+              "hash": null
             }
           },
           "catalogos": {
@@ -1390,7 +1390,7 @@
               "files": [
                 {
                   "url": "https://ampocdevbuk01a.s3.us-east-1.amazonaws.com/cat_Nomina_67bb340d6f.xls",
-                  "local_file": "hf/raw/catalogos/complementos/recibo-de-pago-de-nomina/version-1-2-revision-e/cat_Nomina.xls",
+                  "local_file": "hf/raw/catalogos/complementos/recibo-de-pago-de-nomina/version-1-2-revision-f/cat_Nomina.xls",
                   "hash": "b9235a192814cbf30a2a1def9a2dd0deb29cace3216462658cf7290aea645936"
                 }
               ]
@@ -1401,7 +1401,7 @@
               "files": [
                 {
                   "url": "http://www.sat.gob.mx/sitio_internet/cfd/catalogos/Nomina/catNomina.xsd",
-                  "local_file": "hf/raw/catalogos/complementos/recibo-de-pago-de-nomina/version-1-2-revision-e/catNomina.xsd",
+                  "local_file": "hf/raw/catalogos/complementos/recibo-de-pago-de-nomina/version-1-2-revision-f/catNomina.xsd",
                   "hash": "aeabf62f9901d75d5dccf0fbed13dd9dca6295e5b0ef40c9d89edcae3c641bc9"
                 }
               ]
@@ -1893,8 +1893,8 @@
             "xsd": {
               "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/dividendos/dividendos.xsd",
               "last_modified": null,
-              "local_file": "hf/raw/catalogos/complementos-retenciones/dividendos/version-1-0-revision-a/dividendos.xsd",
-              "hash": "e5cef9d2cac98e7edfa4cc67af3e04bdb16bdc8ecb77808b274a706f3bd9cbae"
+              "local_file": null,
+              "hash": null
             },
             "xslt": {
               "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/dividendos/dividendos.xslt",
@@ -2083,8 +2083,8 @@
             "xsd": {
               "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/operacionesconderivados/operacionesconderivados.xsd",
               "last_modified": null,
-              "local_file": "hf/raw/catalogos/complementos-retenciones/operaciones-con-derivados/version-1-0-revision-a/operacionesconderivados.xsd",
-              "hash": "a726d254ce20a38f89c15cb5520fc0466c50f59fb2b63ae7842102c0eaee1f7c"
+              "local_file": null,
+              "hash": null
             },
             "xslt": {
               "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/operacionesconderivados/operacionesconderivados.xslt",
