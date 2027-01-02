@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2027-01-01T16:20:22.920689",
+  "scraped_at": "2027-01-02T15:03:18.619298",
   "complementos": [
     {
       "name": "Factura de retenciones e información de pagos (Anexo 20)",
@@ -1893,8 +1893,8 @@
             "xsd": {
               "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/dividendos/dividendos.xsd",
               "last_modified": null,
-              "local_file": null,
-              "hash": null
+              "local_file": "hf/raw/catalogos/complementos-retenciones/dividendos/version-1-0-revision-a/dividendos.xsd",
+              "hash": "e5cef9d2cac98e7edfa4cc67af3e04bdb16bdc8ecb77808b274a706f3bd9cbae"
             },
             "xslt": {
               "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/dividendos/dividendos.xslt",
@@ -2083,8 +2083,8 @@
             "xsd": {
               "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/operacionesconderivados/operacionesconderivados.xsd",
               "last_modified": null,
-              "local_file": null,
-              "hash": null
+              "local_file": "hf/raw/catalogos/complementos-retenciones/operaciones-con-derivados/version-1-0-revision-a/operacionesconderivados.xsd",
+              "hash": "a726d254ce20a38f89c15cb5520fc0466c50f59fb2b63ae7842102c0eaee1f7c"
             },
             "xslt": {
               "url": "https://www.sat.gob.mx/esquemas/retencionpago/1/operacionesconderivados/operacionesconderivados.xslt",
